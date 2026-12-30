@@ -74,6 +74,37 @@ These are deterministic model outputs, not real-world predictions.
 
 ## Sensitivity analysis
 
+## Sensitivity Analysis
+
+### 1. Infection Rate Sensitivity (β varied, α fixed at 0.10)
+
+| β | Survivors | Zombies | Removed |
+|---:|---:|---:|---:|
+| 0.10 | 96.15 | 0.93 | 2.92 |
+| 0.20 | 75.78 | 10.94 | 13.28 |
+| 0.30 | 26.15 | 31.04 | 42.81 |
+| 0.40 | 5.26 | 26.41 | 68.32 |
+
+**Infection Rate Sensitivity Graph:**
+
+![Infection Sensitivity](results/infection_sensitivity.png)
+
+---
+
+### 2. Removal Rate Sensitivity (α varied, β fixed at 0.30)
+
+| α | Survivors | Zombies | Removed |
+|---:|---:|---:|---:|
+| 0.05 | 8.72 | 53.45 | 37.83 |
+| 0.10 | 26.15 | 31.04 | 42.81 |
+| 0.15 | 49.90 | 16.42 | 33.68 |
+| 0.20 | 71.18 | 6.98 | 21.84 |
+| 0.25 | 84.71 | 2.34 | 12.95 |
+
+**Removal Rate Sensitivity Graph:**
+
+![Removal Sensitivity](results/removal_sensitivity.png)
+
 ### Infection rate (α fixed at 0.10)
 
 | β | Survivors | Zombies | Removed |
