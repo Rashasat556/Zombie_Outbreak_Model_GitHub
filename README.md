@@ -152,7 +152,6 @@ python zombie_model.py
 Zombie_Outbreak_Model/
 ├── zombie_model.py
 ├── results/
-│   ├── population_simulation.png
 │   ├── infection_sensitivity.png
 │   └── removal_sensitivity.png
 ├── Final_Project_Report.md
