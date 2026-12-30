@@ -16,43 +16,74 @@ A Python-based discrete-time simulation of a hypothetical zombie outbreak in a c
 - Check population conservation, non-negative values, and initial conditions.
 - Visualize the results using Matplotlib.
 
-## Model
+
+## Mathematical Model
 
 The simulation uses one discrete time step per day.
 
-New infections:
+### 1. New Infections
 
-\[
+The number of new infections per day is calculated as:
+
+$$
 I_t = \frac{\beta S_t Z_t}{N}
-\]
+$$
 
-Removed zombies:
+### 2. Removed Zombies
 
-\[
+The number of zombies removed per day is:
+
+$$
 D_t = \alpha Z_t
-\]
+$$
 
-Population updates:
+### 3. Population Update Equations
 
-\[
-S_{t+1}=S_t-I_t
-\]
+The population groups are updated at the end of each day:
 
-\[
-Z_{t+1}=Z_t+I_t-D_t
-\]
+**Survivors:**
 
-\[
-R_{t+1}=R_t+D_t
-\]
+$$
+S_{t+1} = S_t - I_t
+$$
 
-Population conservation:
+**Zombies:**
 
-\[
-S_t+Z_t+R_t=N=100
-\]
+$$
+Z_{t+1} = Z_t + I_t - D_t
+$$
 
-Initial conditions: `S0 = 99`, `Z0 = 1`, `R0 = 0`, `N = 100`.
+**Removed:**
+
+$$
+R_{t+1} = R_t + D_t
+$$
+
+### 4. Population Conservation
+
+The total population remains constant throughout the simulation:
+
+$$
+S_t + Z_t + R_t = N = 100
+$$
+
+### Initial Conditions
+
+$$
+S_0 = 99,\quad Z_0 = 1,\quad R_0 = 0
+$$
+
+$$
+N = 100
+$$
+
+### Model Parameters
+
+- **β (Beta):** Infection rate.
+- **α (Alpha):** Removal rate.
+- **N:** Total population.
+- **t:** Current simulation day.
+
 
 ## Main scenarios
 
